@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "source": "functions",
+    "predeploy": ["cp \"$RESOURCE_DIR/../../../node-sdk/lib/comprobante.mjs\" \"$RESOURCE_DIR/comprobante.mjs\""]
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  }
+}

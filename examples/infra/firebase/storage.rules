@@ -1,0 +1,10 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Los XML firmados y las respuestas de Hacienda solo los lee quien factura; nadie los escribe desde el cliente.
+    match /comprobantes/{rest=**} {
+      allow read: if request.auth != null && request.auth.token.facturar == true;
+      allow write: if false;
+    }
+  }
+}

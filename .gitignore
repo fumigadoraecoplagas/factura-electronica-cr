@@ -1,0 +1,18 @@
+# Secretos: nunca al repositorio
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.pem
+*.key
+secretos/
+credenciales*/
+
+# Datos y salidas locales
+emisor.json
+.consecutivos/
+salida/
+node_modules/
+examples/infra/firebase/functions/comprobante.mjs
+.DS_Store

@@ -1,0 +1,22 @@
+{
+  "name": "factura-electronica-cr-ejemplo-node",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ejemplo de punta a punta: armar, validar, firmar, enviar y consultar comprobantes v4.4 en el sandbox de Hacienda (Costa Rica).",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "preparar": "node emitir.mjs preparar",
+    "enviar": "node emitir.mjs enviar",
+    "estado": "node emitir.mjs estado",
+    "contribuyente": "node consultar-contribuyente.mjs"
+  },
+  "dependencies": {
+    "@dojocoding/hacienda-sdk": "^0.16.1",
+    "node-forge": "^1.4.4"
+  },
+  "optionalDependencies": {
+    "playwright-core": "^1.50.0"
+  },
+  "license": "MIT"
+}

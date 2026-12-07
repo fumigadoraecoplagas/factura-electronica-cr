@@ -1,0 +1,16 @@
+{
+  "tipo": "TE",
+  "condicionVenta": "01",
+  "medioPago": "01",
+  "lineas": [
+    {
+      "codigoCabys": "8314300000000",
+      "cantidad": 1,
+      "unidadMedida": "Sp",
+      "detalle": "Instalación de software (prueba sandbox)",
+      "precioUnitario": 25000,
+      "esServicio": true,
+      "impuesto": [{ "codigo": "01", "codigoTarifaIVA": "08", "tarifa": 13 }]
+    }
+  ]
+}

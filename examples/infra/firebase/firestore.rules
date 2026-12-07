@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Solo las funciones (Admin SDK) escriben comprobantes y consecutivos.
+    // Un cliente nunca asigna un consecutivo ni cambia un estado: eso abre la puerta a huecos y fraudes.
+    match /comprobantes/{clave} {
+      allow read: if request.auth != null && request.auth.token.facturar == true;
+      allow write: if false;
+    }
+    match /emisores/{id}/{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

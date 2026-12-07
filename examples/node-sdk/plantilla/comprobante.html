@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>{{TITULO}} {{CONSECUTIVO}}</title>
+<style>
+/* Plantilla neutra de representación gráfica. Cambiá --acento y el bloque del emisor por tu marca. */
+@page { size: letter; margin: 0 }
+* { box-sizing: border-box; margin: 0; padding: 0 }
+:root { --tinta: #1c1b19; --suave: #4a4741; --linea: #d9d4ca; --fondo: #fffefb; --acento: #b4381f }
+body { font: 10pt/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--tinta); background: #ece8df }
+.hoja { width: 8.5in; min-height: 11in; margin: 24px auto; background: var(--fondo); padding: .6in .65in; display: flex; flex-direction: column }
+@media print { body { background: #fff } .hoja { margin: 0 } }
+h1 { font: 700 26pt/1 Georgia, "Times New Roman", serif; letter-spacing: -.01em }
+.cab { display: grid; grid-template-columns: 1fr auto; gap: 24px; border-bottom: 3px solid var(--tinta); padding-bottom: 18px }
+.cab .num { text-align: right; color: var(--suave) }
+.cab .num b { display: block; color: var(--tinta); font-size: 13pt; font-variant-numeric: tabular-nums }
+.prueba { display: inline-block; margin-top: 10px; color: var(--acento); font-weight: 700 }
+.partes { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; margin: 22px 0 }
+.k { font-size: 8.5pt; font-weight: 700; color: var(--acento); text-transform: uppercase; letter-spacing: .06em; margin-bottom: 3px }
+.partes b { font-size: 11pt }
+.meta { display: flex; gap: 32px; margin-bottom: 18px; color: var(--suave) }
+.meta b { display: block; color: var(--tinta) }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums }
+th { text-align: left; font-size: 8.5pt; border-bottom: 1.5px solid var(--tinta); padding: 6px 8px }
+td { border-bottom: 1px solid var(--linea); padding: 9px 8px; vertical-align: top }
+.n { text-align: right; white-space: nowrap }
+td small { display: block; color: var(--suave) }
+.sumas { margin: 18px 0 0 auto; width: 3in }
+.sumas div { display: flex; justify-content: space-between; padding: 3px 0 }
+.sumas .t { border-top: 3px solid var(--tinta); margin-top: 6px; padding-top: 8px; font: 700 15pt Georgia, serif }
+.pie { margin-top: auto; padding-top: 24px; font-size: 8pt; color: var(--suave); border-top: 1px solid var(--linea) }
+.pie code { font-size: 8.5pt; color: var(--tinta); word-break: break-all }
+</style>
+</head>
+<body>
+<div class="hoja">
+  <div class="cab">
+    <div>
+      <h1>{{TITULO}}</h1>
+      <div class="prueba">{{ESTADO}}</div>
+    </div>
+    <div class="num">Consecutivo<b>{{NUMERO}}</b>{{FECHA}}</div>
+  </div>
+  <div class="partes">
+    <div><div class="k">Emisor</div>{{EMISOR}}</div>
+    <div><div class="k">Receptor</div>{{RECEPTOR}}</div>
+  </div>
+  <div class="meta">
+    <div>Condición<b>{{CONDICION}}</b></div>
+    <div>Medio de pago<b>{{MEDIO}}</b></div>
+    <div>Moneda<b>{{MONEDA}}</b></div>
+  </div>
+  <table>
+    <thead><tr><th>#</th><th>Detalle</th><th class="n">Cant.</th><th class="n">Precio</th><th class="n">Desc.</th><th class="n">IVA</th><th class="n">Total</th></tr></thead>
+    <tbody>{{FILAS}}</tbody>
+  </table>
+  <div class="sumas">{{SUMAS}}</div>
+  <div class="pie">
+    Clave numérica: <code>{{CLAVE}}</code><br>
+    Emitida conforme a la resolución MH-DGT-RES-0027-2024 de la Dirección General de Tributación. Versión 4.4.
+  </div>
+</div>
+</body>
+</html>

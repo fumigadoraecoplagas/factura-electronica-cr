@@ -1,0 +1,23 @@
+{
+  "tipo": "FE",
+  "receptor": {
+    "nombre": "Comercial de Ejemplo Limitada",
+    "identificacion": { "tipo": "02", "numero": "3102654321" },
+    "correoElectronico": "cuentasporpagar@example.com"
+  },
+  "condicionVenta": "02",
+  "plazoCredito": "30",
+  "medioPago": "04",
+  "lineas": [
+    {
+      "codigoCabys": "8314300000000",
+      "cantidad": 2,
+      "unidadMedida": "Sp",
+      "detalle": "Soporte mensual de software (prueba sandbox)",
+      "precioUnitario": 45000,
+      "esServicio": true,
+      "descuento": [{ "montoDescuento": 5000, "codigoDescuento": "07", "naturalezaDescuento": "Descuento comercial" }],
+      "impuesto": [{ "codigo": "01", "codigoTarifaIVA": "08", "tarifa": 13 }]
+    }
+  ]
+}

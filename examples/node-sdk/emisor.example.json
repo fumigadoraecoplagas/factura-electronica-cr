@@ -1,0 +1,18 @@
+{
+  "proveedorSistemas": "3101000000",
+  "codigoActividadEmisor": "6201.0",
+  "sucursal": "001",
+  "terminal": "00001",
+  "emisor": {
+    "nombre": "EMPRESA DE EJEMPLO SOCIEDAD ANONIMA",
+    "nombreComercial": "Ejemplo",
+    "identificacion": { "tipo": "02", "numero": "3101000000" },
+    "correoElectronico": "facturas@example.com",
+    "ubicacion": {
+      "provincia": "1",
+      "canton": "01",
+      "distrito": "01",
+      "otrasSenas": "Dirección de ejemplo, 100 m norte del parque"
+    }
+  }
+}
