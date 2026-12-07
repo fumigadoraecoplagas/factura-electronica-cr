@@ -2,8 +2,6 @@
 
 Guía práctica y ejemplos de código para emitir comprobantes electrónicos ante el Ministerio de Hacienda de Costa Rica con un sistema propio: normativa, estructura del XML, firma XAdES-EPES, API de recepción, credenciales en TRIBU-CR, el ecosistema de librerías abiertas y una infraestructura de referencia lista para adaptar.
 
-Todo lo que dice "probado" se probó contra el **sandbox de Hacienda** en diciembre de 2026. Lo que no se pudo verificar está marcado como tal.
-
 > No es asesoría legal ni tributaria. Ante cualquier diferencia, mandan la resolución y el Anexo vigentes ([fuentes](docs/fuentes.md)).
 
 ## Contenido
